@@ -1,2 +1,2 @@
 flask==5.0.3
-tensirflow
+tensorflow==1.0.0
