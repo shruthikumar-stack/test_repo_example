@@ -1,4 +1,4 @@
-# Test Merge Repo
+# Test Merge Repos
 
 A simple Python Flask application for testing the merge flow in Helix.
 
