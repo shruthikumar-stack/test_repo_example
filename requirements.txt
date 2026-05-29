@@ -1,2 +1,2 @@
-flask==5.0.5
+flask==5.0.8
 tensirflow
